@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O'zbek Milliy Taomlari</title>
+    <!-- Zamonaviy shriftlar qo'shildi -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Milliy Taomlar 🇺🇿</div>
+        <ul class="nav-links">
+            <li><a href="#" data-page="home" class="active">Bosh sahifa</a></li>
+            <li><a href="#" data-page="palov">Palov</a></li>
+            <li><a href="#" data-page="somsa">Somsa</a></li>
+            <li><a href="#" data-page="lagmon">Lag'mon</a></li>
+            <li><a href="#" data-page="shashlik">Shashlik</a></li>
+            <li><a href="#" data-page="manti">Manti</a></li>
+            <li><a href="#" data-page="quiz">Savol-Javob</a></li>
+            <li><a href="#" data-page="contact">Aloqa</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <!-- SPA (Single Page Application) g'oyasi boyicha kontent shu yerga dinamik yuklanadi -->
+    <main id="app">
+        <div class="loader-container">
+            <div class="loader"></div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 O'zbek Milliy Taomlari. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
